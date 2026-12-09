@@ -9,7 +9,6 @@ place and copied into each Claude config home.
 claude/
   skills/        Skills (one directory each, with a SKILL.md)
   agents/        Subagent definitions (one .md file each)
-.claude/skills/  Skills for working on this repo itself
 ```
 
 This repo is the source of truth. Skills are created and edited here, committed and pushed to
@@ -29,11 +28,3 @@ matches it. You can also invoke one directly, e.g. `/manage-skills` in Claude Co
 | `manage-local-tasks` | Tasks as markdown files in a local folder: create, list, block, tag, complete, read. |
 | `manage-linear-tasks` | Tasks as Linear issues and sub-issues, plus attached documents and file uploads. Needs `LINEAR_API_KEY`. |
 | `manage-asana-tasks` | Tasks as Asana tasks and subtasks, plus attached markdown documents. Needs `ASANA_ACCESS_TOKEN`. |
-
-## Working on this repo
-
-`.claude/skills/` holds skills for maintaining this repo. They are not installed anywhere.
-
-| Skill | What it does |
-| --- | --- |
-| `create-agent` | Writes a new subagent under `claude/agents/`. |
