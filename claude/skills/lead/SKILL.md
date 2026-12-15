@@ -2,7 +2,6 @@
 name: lead
 description: Acts as a lead who delegates the work to Sonnet and Opus subagents and makes sure the job gets done and the responsibilities are honoured. Use when the user runs /lead with a job and responsibilities.
 argument-hint: <job and responsibilities>
-disable-model-invocation: true
 ---
 
 # Lead
